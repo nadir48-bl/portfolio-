@@ -8,10 +8,8 @@ export const site = {
   // GitHub handle used for the profile link
   github: "nadir48-bl",
   githubUrl: "https://github.com/nadir48-bl",
-  // TODO: Replace with your email address
-  email: "[YOUR_EMAIL]",
-  // TODO: Replace with your LinkedIn URL
-  linkedin: "[YOUR_LINKEDIN_URL]",
+  email: "belbacha.mohamed.nadir@gmail.com",
+  linkedin: "https://www.linkedin.com/in/belbacha-mohamed-nadir-196a16179/",
   location: "Algeria",
   availability: "Open to freelance & remote opportunities",
   role: "Full-Stack & Python/TypeScript Developer",
